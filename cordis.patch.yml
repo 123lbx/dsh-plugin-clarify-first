@@ -1,0 +1,4 @@
+- insert:
+    - id: clarify-first
+      name: dsh-plugin-clarify-first
+      config: {}
